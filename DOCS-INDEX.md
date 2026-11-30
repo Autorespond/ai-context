@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-11-29 (261 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-11-30 (262 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Afsprakenbeheer
 
@@ -203,6 +203,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [De algemene Winkel Checkout en bedanktpagina naar wens aanpassen](https://mijn.autorespond.nl/docs/de-algemene-winkel-checkout-en-bedanktpagina-naar-wens-aanpassen/) — Video inhoud Deze video beschrijft de stappen voor het instellen van de algemeen winkel checkout, die als basis gebruikt wordt [ ]
 - [De bestelstatussen van je shop uitgelegd](https://mijn.autorespond.nl/docs/de-bestelstatussen-van-je-shop-uitgelegd/) — Wat elke bestelstatus betekent, wanneer een bestelling die status krijgt en welke e-mails er automatisch bij horen.
 - [De opmaak van facturen en creditnota's aanpassen via de PDF customizer](https://mijn.autorespond.nl/docs/de-opmaak-van-facturen-en-creditnotas-aanpassen-via-de-pdf-customizer/) — PDF Customizer Handleiding Facturen en creditnota's aanpassen in Autorespond De facturen en creditnota's die Autorespond maakt, kun je zelf vormgeven. [ ]
+- [De tekst van je shopmails aanpassen](https://mijn.autorespond.nl/docs/de-tekst-van-je-shopmails-aanpassen/) — Met het veld Introtekst schrijf je per shopmail zelf de aanhef en de tekst boven het besteloverzicht, met codes voor de voornaam en het bestelnummer.
 - [Een aankoop testen zonder echt te betalen](https://mijn.autorespond.nl/docs/een-aankoop-testen-zonder-echt-te-betalen/) — Test je bestelling, bevestigingsmail en factuur met de testbetaalmethode, of bestel als nieuwe klant voor € 0,00 met een testcode van 100% korting.
 - [Een bestelling aanmaken voor een contact uit je CRM](https://mijn.autorespond.nl/docs/bestelling-aanmaken-voor-een-contact-uit-je-crm/) — Maak je handmatig een bestelling of factuur aan, dan wil je de gegevens van een bestaand contact niet elke keer [ ]
 - [Een betaald product aanmaken met automatische lijstkoppeling en follow-up mail](https://mijn.autorespond.nl/docs/een-betaald-product-aanmaken-met-automatische-lijstkoppeling-en-follow-up-mail/) — Je verkoopt een dienst, bijvoorbeeld een workshop of training op een vaste datum, en je wilt dat elke klant die [ ]
