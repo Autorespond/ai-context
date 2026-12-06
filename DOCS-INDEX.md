@@ -1,6 +1,25 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-05 (269 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-06 (285 artikelen). Open alleen het artikel dat bij de vraag past.
+
+## Affiliate systeem
+
+- [Affiliate-commissies in je webshop instellen](https://mijn.autorespond.nl/docs/affiliate-commissies-webshop-instellen/) — Stel afwijkende commissies in per product of categorie en regel commissies op abonnementsverlengingen en levenslange commissie.
+- [Affiliate-tracking via je eigen website (ander domein)](https://mijn.autorespond.nl/docs/affiliate-tracking-eigen-website/) — Laat affiliates naar je hoofdwebsite linken terwijl de verkoop in je Autorespond-omgeving netjes wordt toegeschreven: twee routes plus een testplan.
+- [Affiliate-uitbetalingen in je boekhouding](https://mijn.autorespond.nl/docs/affiliate-uitbetalingen-boekhouding/) — Verwerk affiliate-commissies correct in je administratie: facturen of selfbilling bij bedrijven, vastlegging en opgaaf UBD bij particulieren.
+- [Affiliates automatisch opvolgen in je CRM](https://mijn.autorespond.nl/docs/affiliate-gegevens-in-je-crm/) — Koppel het affiliate-systeem aan je CRM: automatische lijsten, tags en automatiseringen bij aanmelding, verkoop en uitbetaling.
+- [Affiliates belonen met korting in plaats van geld](https://mijn.autorespond.nl/docs/affiliates-belonen-met-korting/) — Verreken commissies als korting op het abonnement van je affiliate of als kortingscode voor de volgende aankoop.
+- [Affiliates goedkeuren en voorwaarden stellen](https://mijn.autorespond.nl/docs/affiliates-goedkeuren-en-voorwaarden/) — Richt de goedkeuring in, vraag een testimonial als voorwaarde en laat klanten direct na hun bestelling starten als affiliate.
+- [Affiliates uitbetalen](https://mijn.autorespond.nl/docs/affiliates-uitbetalen/) — Maak een uitbetalingsronde, exporteer de betaallijst, maak zelf over en registreer de uitbetaling.
+- [Affiliates werven, aanmelden en beheren](https://mijn.autorespond.nl/docs/affiliates-werven-en-beheren/) — Open de aanmelding, bepaal je aanmeldvelden, voeg zelf affiliates toe en werk met groepen en profielen.
+- [E-mails en notificaties van het affiliate-systeem](https://mijn.autorespond.nl/docs/affiliate-emails-en-notificaties/) — Stel de afzender in, kies welke notificaties actief zijn en pas de inhoud van de affiliate-mails aan met SmartCodes.
+- [Handmatige verwijzingen en veelvoorkomende vragen](https://mijn.autorespond.nl/docs/handmatige-verwijzingen-en-randgevallen/) — Voeg handmatig verwijzingen toe, registreer conversies van externe systemen en los de bekendste trackingvragen op.
+- [Je affiliateprogramma koppelen aan je AI-assistent (FluentAffiliate MCP)](https://mijn.autorespond.nl/docs/je-affiliateprogramma-koppelen-aan-je-ai-assistent-fluentaffiliate-mcp/) — Vraag je AI-assistent wie je beste affiliates zijn, hoeveel commissie er openstaat en laat verwijzingen klaarzetten voor goedkeuring. Zo zet je de MCP-koppeling van het…
+- [Je eigen affiliateprogramma starten](https://mijn.autorespond.nl/docs/affiliateprogramma-opzetten/) — Zet de basis van je affiliateprogramma op: commissie, cookie-duur, tracking-instellingen en de portaalpagina voor je affiliates.
+- [Kortingscodes en kortingslinks per affiliate](https://mijn.autorespond.nl/docs/affiliate-kortingscodes-en-kortingslinks/) — Koppel een kortingscode aan een affiliate zodat elke bestelling met die code automatisch goed wordt toegeschreven, en maak kortingslinks met de code al ingevuld.
+- [Promotiemateriaal en landingspagina's voor je affiliates](https://mijn.autorespond.nl/docs/promomateriaal-en-landingspaginas-voor-affiliates/) — Zet banners, teksten en QR-codes klaar met de affiliate-link al verwerkt, en maak persoonlijke landingspagina's zonder zichtbare code.
+- [Verwijzingen en commissies beheren](https://mijn.autorespond.nl/docs/verwijzingen-en-commissies-beheren/) — Beoordeel, corrigeer en controleer de verkopen die affiliates aanbrengen, inclusief statussen, terugbetalingen en het bezoeken-log.
+- [Zo werkt het affiliate-dashboard (voor je affiliates)](https://mijn.autorespond.nl/docs/affiliate-dashboard-voor-affiliates/) — Uitleg voor affiliates: inloggen op het portaal, links genereren, resultaten volgen en uitbetalingsgegevens invullen. Direct door te sturen.
 
 ## Afsprakenbeheer
 
