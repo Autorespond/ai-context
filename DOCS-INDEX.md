@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-08 (289 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-09 (290 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -277,6 +277,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Per product een eigen tekst of aparte voorwaarden op de factuur](https://mijn.autorespond.nl/docs/per-product-een-eigen-tekst-of-aparte-voorwaarden-op-de-factuur/) — Wil je bij een bepaald product een eigen tekst op de factuur tonen, bijvoorbeeld afwijkende voorwaarden of betalingscondities? Dat kan [ ]
 - [Prijzen inclusief btw tonen in je shop en checkout](https://mijn.autorespond.nl/docs/prijzen-inclusief-btw-tonen-in-je-shop-en-checkout/) — Je voert prijzen exclusief btw in, maar je klant ziet ze inclusief btw. Zo stel je de prijsweergave in voor de shop, de winkelwagen en de checkout, met een tekst zoals…
 - [Producten btw-vrijgesteld verkopen (en correct op de factuur)](https://mijn.autorespond.nl/docs/producten-btw-vrijgesteld-verkopen-en-correct-op-de-factuur/) — Zo verkoop je een btw-vrijgesteld product en zet je de verplichte vermelding BTW vrijgesteld (0%) op de factuur.
+- [Producten in bulk verwijderen: meerdere producten tegelijk naar de prullenbak](https://mijn.autorespond.nl/docs/producten-in-bulk-verwijderen-meerdere-producten-tegelijk-naar-de-prullenbak/) — Verwijder meerdere producten in één keer via Shop → Producten: selecteren, naar de prullenbak verplaatsen, de prullenbak leegmaken of een product terugzetten, en…
 - [Producten verbergen in de webshop](https://mijn.autorespond.nl/docs/producten-verbergen-in-de-webshop/) — Producten verbergen in de webshop Je kunt producten in je Autorespond webshop verbergen zonder ze te verwijderen. Dit is handig [ ]
 - [Producten weergeven op een pagina met shortcodes — inclusief filteren op categorie en uitgelichte producten](https://mijn.autorespond.nl/docs/producten-weergeven-op-een-pagina-met-shortcodes-inclusief-filteren-op-categorie/) — Producten weergeven op een pagina met shortcodes In Autorespond kun je je webshopproducten op elke gewenste pagina tonen zonder dat [ ]
 - [Productomschrijving weergeven op PDF-factuur](https://mijn.autorespond.nl/docs/productomschrijving-weergeven-op-pdf-factuur/) — Standaard staat alleen de productnaam op je PDF-factuur. Als je ook de productomschrijving wilt tonen, kun je dit eenvoudig inschakelen [ ]
