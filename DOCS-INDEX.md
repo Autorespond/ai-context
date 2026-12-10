@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-09 (290 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-10 (291 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -263,6 +263,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Het factuurnummer van een bestaande factuur aanpassen](https://mijn.autorespond.nl/docs/het-factuurnummer-van-een-bestaande-factuur-aanpassen/) — Heb je je eigen factuurnummering pas ingesteld nadat de eerste bestellingen al binnen waren? Dan staan er facturen in je [ ]
 - [Hoe kan ik een betaalmethode aanpassen](https://mijn.autorespond.nl/docs/hoe-kan-ik-een-betaalmethode-aanpassen/) — Mollie betaalmethoden instellen en beheren Met Mollie als betaalgateway kun je verschillende betaalmethoden aanbieden in je webshop, zoals iDEAL, creditcard, [ ]
 - [Hoe werkt een abonnement in de webshop?](https://mijn.autorespond.nl/docs/hoe-werkt-een-abonnement-in-de-webshop/) — Wanneer een klant een abonnementsproduct koopt in je webshop, zie je in het bestellingenoverzicht twee nummers: een bestelnummer en een [ ]
+- [Je klant laten kiezen bij het afrekenen: automatisch afschrijven of elke termijn een betaallink](https://mijn.autorespond.nl/docs/je-klant-laten-kiezen-bij-het-afrekenen-automatisch-afschrijven-of-elke-termijn-een-betaallink/) — Met de instelling Betaalkeuze kiest je klant bij het afrekenen van een abonnement zelf of de volgende termijnen automatisch worden afgeschreven of dat hij elke termijn…
 - [Je webshop koppelen aan Moneybird (boekhouding)](https://mijn.autorespond.nl/docs/webshop-koppelen-aan-moneybird/) — Gebruik je Moneybird voor je boekhouding? Dan kun je je webshop er rechtstreeks aan koppelen. Elke betaalde bestelling wordt automatisch [ ]
 - [Keuzehulp: los product, product met varianten of de afsprakenplanner?](https://mijn.autorespond.nl/docs/keuzehulp-los-product-varianten-of-afsprakenplanner/) — Welke route past bij je aanbod: een gewoon product, één product met varianten (pakketten of datums) of een groepsafspraak in de afsprakenplanner? Een overzicht per…
 - [Klanten automatisch belonen met een persoonlijke couponcode](https://mijn.autorespond.nl/docs/klanten-automatisch-belonen-met-een-persoonlijke-couponcode/) — Geef elke koper van een product automatisch een persoonlijke, unieke kortingscode voor de volgende bestelling. Zo stel je het in met een cadeau-coupon met "Automatisch…
