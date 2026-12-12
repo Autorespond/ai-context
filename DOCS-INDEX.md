@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-11 (291 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-12 (292 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -15,6 +15,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Affiliates werven, aanmelden en beheren](https://mijn.autorespond.nl/docs/affiliates-werven-en-beheren/) — Open de aanmelding, bepaal je aanmeldvelden, voeg zelf affiliates toe en werk met groepen en profielen.
 - [E-mails en notificaties van het affiliate-systeem](https://mijn.autorespond.nl/docs/affiliate-emails-en-notificaties/) — Stel de afzender in, kies welke notificaties actief zijn en pas de inhoud van de affiliate-mails aan met SmartCodes.
 - [Handmatige verwijzingen en veelvoorkomende vragen](https://mijn.autorespond.nl/docs/handmatige-verwijzingen-en-randgevallen/) — Voeg handmatig verwijzingen toe, registreer conversies van externe systemen en los de bekendste trackingvragen op.
+- [Het affiliateportaal op een eigen pagina zetten](https://mijn.autorespond.nl/docs/het-affiliateportaal-op-een-eigen-pagina-zetten/) — Geef je affiliates een eigen inlogpagina in plaats van de tab in Mijn account: kies de portaalpagina bij Affiliate gebied, zet de tab in Mijn account uit en loop de…
 - [Je affiliateprogramma koppelen aan je AI-assistent (FluentAffiliate MCP)](https://mijn.autorespond.nl/docs/je-affiliateprogramma-koppelen-aan-je-ai-assistent-fluentaffiliate-mcp/) — Vraag je AI-assistent wie je beste affiliates zijn, hoeveel commissie er openstaat en laat verwijzingen klaarzetten voor goedkeuring. Zo zet je de MCP-koppeling van het…
 - [Je eigen affiliateprogramma starten](https://mijn.autorespond.nl/docs/affiliateprogramma-opzetten/) — Zet de basis van je affiliateprogramma op: commissie, cookie-duur, tracking-instellingen en de portaalpagina voor je affiliates.
 - [Kortingscodes en kortingslinks per affiliate](https://mijn.autorespond.nl/docs/affiliate-kortingscodes-en-kortingslinks/) — Koppel een kortingscode aan een affiliate zodat elke bestelling met die code automatisch goed wordt toegeschreven, en maak kortingslinks met de code al ingevuld.
