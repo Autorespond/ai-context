@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-14 (321 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-15 (322 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -253,6 +253,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Een coupon automatisch laten toepassen](https://mijn.autorespond.nl/docs/een-coupon-automatisch-laten-toepassen/) — Soms wil je een korting geven zonder dat klanten een code hoeven te kennen of in te typen. Denk aan [ ]
 - [Een eigen bedanktpagina na aankoop (en waarom de standaardpagina meestal beter is)](https://mijn.autorespond.nl/docs/een-eigen-bedanktpagina-na-aankoop-en-waarom-de-standaardpagina-meestal-beter-is/) — Na het afrekenen landt je koper op de bedanktpagina van je verkoopfunnel of van de winkel-checkout. Wil je kopers na [ ]
 - [Een eigen omschrijving per bestelregel op de factuur zetten](https://mijn.autorespond.nl/docs/een-eigen-omschrijving-per-bestelregel-op-de-factuur-zetten/) — Factureer je een klant regelmatig voor werkzaamheden, met elke keer een ander bedrag? Dan wil je per factuur kunnen aangeven [ ]
+- [Een eigen tekst meesturen in de factuurmail van één bestelling](https://mijn.autorespond.nl/docs/een-eigen-tekst-meesturen-in-de-factuurmail-van-een-bestelling/) — Je stuurt een factuur naar een klant en wilt er deze keer een persoonlijke regel bij zetten, bijvoorbeeld een overzicht [ ]
 - [Een individuele verkoopfunnel aanmaken: eigen checkout voor een specifiek product](https://mijn.autorespond.nl/docs/een-individuele-verkoopfunnel-aanmaken-eigen-checkout-voor-een-specifiek-product/) — Standaard rekenen al je klanten af via dezelfde winkel-checkout. Soms wil je voor één specifiek product een eigen afrekenpagina: met [ ]
 - [Een kopie (cc of bcc) van je shopmails en facturen ontvangen](https://mijn.autorespond.nl/docs/een-kopie-cc-of-bcc-van-je-shopmails-en-facturen-ontvangen/) — Zet je eigen adres of dat van je boekhouder in het veld Bcc van een shopmail, dan krijg je een kopie van elke factuurmail die je klant ontvangt. Zo kies je de juiste…
 - [Een korting tijdens de looptijd van een abonnement aanpassen](https://mijn.autorespond.nl/docs/een-korting-tijdens-de-looptijd-van-een-abonnement-aanpassen/) — Soms wil je een klant niet meteen korting geven, maar pas na een aantal verlengingen. Denk aan een loyaliteitskorting die [ ]
