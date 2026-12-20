@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-19 (322 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-20 (323 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -162,6 +162,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 
 - [Aanmelders die hun inschrijving nog niet bevestigd hebben terugvinden (dubbele opt-in)](https://mijn.autorespond.nl/docs/aanmelders-die-hun-inschrijving-nog-niet-bevestigd-hebben-terugvinden-dubbele-opt-in/) — Waar je mensen vindt die een formulier invulden maar de bevestigingsmail nog niet aanklikten, waarom ze niet bij je contacten staan en hoe lang ze bewaard blijven.
 - [Aanmelders van één formulier aan meerdere lijsten toevoegen](https://mijn.autorespond.nl/docs/aanmelders-van-een-formulier-aan-meerdere-lijsten-toevoegen/) — Iemand meldt zich via je formulier aan voor een gratis e-book of een workshop, en je wilt diegene meteen ook [ ]
+- [Aanmelding komt niet in je lijst na de dubbele opt-in: controleer de bevestigingsknop](https://mijn.autorespond.nl/docs/aanmelding-komt-niet-in-lijst-na-dubbele-opt-in-bevestigingsknop/) — Je hebt een formulier met een dubbele opt-in gemaakt, de bevestigingsmail komt netjes aan en je klikt op de knop. [ ]
 - [Conversies meten bij formulier-aanmeldingen (Google Ads en Facebook)](https://mijn.autorespond.nl/docs/conversies-meten-bij-formulier-aanmeldingen-google-ads-en-facebook/) — Meet aanmeldingen via formulieren als conversies in Google Ads of Facebook: stuur het formulier door naar een bedanktpagina met je meetcode, ook als het formulier in…
 - [De layout en knop van je formulier aanpassen](https://mijn.autorespond.nl/docs/formulier-padding-en-styling-aanpassen-in-autorespond/) — Pas de aanmeldknop, velden en styling van je formulier aan: knoptekst, -grootte en -kleur, labels en veldgrootte via Voorbeeld &#038; ontwerp.
 - [De websitenaam onderaan je formuliermails vervangen door een eigen tekst](https://mijn.autorespond.nl/docs/de-websitenaam-onderaan-je-formuliermails-vervangen-door-een-eigen-tekst/) — Vervang de regel met © en je websitenaam onder formuliermails, zoals de dubbele opt-in-bevestiging, door een eigen voettekst.
