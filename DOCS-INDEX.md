@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-28 (324 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-29 (326 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -158,6 +158,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Waarom je campagne naar minder contacten gaat: statussen, bounces en je lijst opschonen](https://mijn.autorespond.nl/docs/campagne-minder-ontvangers-dan-contacten/) — Je stelt een nieuwsbrief op, kiest je lijsten en ziet onderaan bijvoorbeeld "504 contacten gevonden op basis van je selectie". [ ]
 - [WhatsApp-berichten versturen vanuit je CRM (Messaging)](https://mijn.autorespond.nl/docs/whatsapp-berichten-versturen-vanuit-je-crm-messaging/) — Verstuur WhatsApp-campagnes, automatische berichten en 1-op-1 gesprekken vanuit je CRM. Zo zet je de Messaging-module aan en koppel je Twilio of de Meta Cloud API.
 - [Zien naar wie je campagne ging, en een verstuurde campagne naar nieuwe contacten sturen](https://mijn.autorespond.nl/docs/verstuurde-campagne-naar-nieuwe-contacten-sturen/) — Na het versturen van een campagne wil je soms weten wie hem precies kreeg, of een bepaald contact hem kreeg. [ ]
+- [Zien waar een e-mailtemplate gebruikt wordt en wijzigingen doorzetten](https://mijn.autorespond.nl/docs/template-gebruikt-in-en-wijzigingen-doorzetten/) — Je hebt een e-mailtemplate geschreven of verbeterd en wilt die tekst laten versturen vanuit een automatisering of een e-mailreeks. Dan [ ]
 
 ## Formulieren (Fluentforms)
 
@@ -253,6 +254,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Een bestelling aanmaken voor een contact uit je CRM](https://mijn.autorespond.nl/docs/bestelling-aanmaken-voor-een-contact-uit-je-crm/) — Maak je handmatig een bestelling of factuur aan, dan wil je de gegevens van een bestaand contact niet elke keer [ ]
 - [Een betaald product aanmaken met automatische lijstkoppeling en follow-up mail](https://mijn.autorespond.nl/docs/een-betaald-product-aanmaken-met-automatische-lijstkoppeling-en-follow-up-mail/) — Je verkoopt een dienst, bijvoorbeeld een workshop of training op een vaste datum, en je wilt dat elke klant die [ ]
 - [Een coupon automatisch laten toepassen](https://mijn.autorespond.nl/docs/een-coupon-automatisch-laten-toepassen/) — Soms wil je een korting geven zonder dat klanten een code hoeven te kennen of in te typen. Denk aan [ ]
+- [Een ebook of ander digitaal bestand verkopen als downloadbaar product](https://mijn.autorespond.nl/docs/een-ebook-of-ander-digitaal-bestand-verkopen-als-downloadbaar-product/) — Verkoop je een ebook, werkboek of ander digitaal bestand in je shop, dan wil je dat je klant het meteen [ ]
 - [Een eigen bedanktpagina na aankoop (en waarom de standaardpagina meestal beter is)](https://mijn.autorespond.nl/docs/een-eigen-bedanktpagina-na-aankoop-en-waarom-de-standaardpagina-meestal-beter-is/) — Na het afrekenen landt je koper op de bedanktpagina van je verkoopfunnel of van de winkel-checkout. Wil je kopers na [ ]
 - [Een eigen omschrijving per bestelregel op de factuur zetten](https://mijn.autorespond.nl/docs/een-eigen-omschrijving-per-bestelregel-op-de-factuur-zetten/) — Factureer je een klant regelmatig voor werkzaamheden, met elke keer een ander bedrag? Dan wil je per factuur kunnen aangeven [ ]
 - [Een eigen tekst meesturen in de factuurmail van één bestelling](https://mijn.autorespond.nl/docs/een-eigen-tekst-meesturen-in-de-factuurmail-van-een-bestelling/) — Je stuurt een factuur naar een klant en wilt er deze keer een persoonlijke regel bij zetten, bijvoorbeeld een overzicht [ ]
