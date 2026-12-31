@@ -1,6 +1,6 @@
 # Autorespond documentatie: index
 
-Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-30 (326 artikelen). Open alleen het artikel dat bij de vraag past.
+Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte samenvatting. Automatisch bijgewerkt op 2026-12-31 (328 artikelen). Open alleen het artikel dat bij de vraag past.
 
 ## Affiliate systeem
 
@@ -80,6 +80,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 - [Cursusvoortgang en statistieken bekijken](https://mijn.autorespond.nl/docs/cursusvoortgang-en-statistieken-bekijken/) — Bekijk de voortgang van je cursisten, leer de cijfers lezen en speel er automatisch op in met e-mailflows, het leaderboard en slimme segmentatie.
 - [De feed levendig houden: posts, polls, GIF's en vastgezette berichten](https://mijn.autorespond.nl/docs/de-feed-levendig-houden-posts-polls-gifs-en-vastgezette-berichten/) — Alle postvormen op een rij: posts met media, polls, vastgezette berichten en onderwerpen — plus beproefde rituelen die je feed levendig houden.
 - [E-mailnotificaties van de community instellen](https://mijn.autorespond.nl/docs/e-mailnotificaties-van-de-community-instellen/) — Stel de community-mails goed af: afzender, notificaties per gebeurtenis en de samenvattingsmail die stille leden terughaalt.
+- [Een AI-chatbot in je leeromgeving plaatsen](https://mijn.autorespond.nl/docs/ai-chatbot-in-je-leeromgeving-plaatsen/) — Zet een eigen AI-chatbot op een besloten pagina in je leeromgeving en geef alleen deelnemers met de juiste tag toegang.
 - [Een cursus toevoegen en beheren](https://mijn.autorespond.nl/docs/een-cursus-toevoegen-en-beheren/) — Maak een complete cursus: secties en lessen, videolessen, uitgelichte afbeeldingen, privacy en publicatie, en drie manieren om cursisten toe te voegen.
 - [Een roadmap of projectboard in je community](https://mijn.autorespond.nl/docs/een-roadmap-of-projectboard-in-je-community/) — Laat leden ideeën indienen en stemmen op een roadmap, of werk samen op een projectboard — allebei naadloos in je portaal.
 - [Je community als visitekaartje: homepage en vindbaarheid](https://mijn.autorespond.nl/docs/je-community-als-visitekaartje-homepage-en-vindbaarheid/) — Bepaal de plek van je community op je website, kies wat openbaar is, gebruik lock-screens als landingspagina en maak het portaal vindbaar met een sitemap.
@@ -340,6 +341,7 @@ Alle artikelen op https://mijn.autorespond.nl/docs/ per onderwerp, met korte sam
 
 - [Aftelklok op je checkout- of landingspagina](https://mijn.autorespond.nl/docs/aftelklok-op-je-checkout-of-landingspagina/) — Een aftelklok op je checkout- of landingspagina laat bezoekers zien hoelang een aanbod nog geldig is. Dat maakt een deadline [ ]
 - [Een knop met een link op een pagina zetten (Elementor)](https://mijn.autorespond.nl/docs/een-knop-met-een-link-op-een-pagina-zetten-elementor/) — Zet met Elementor een knop op een pagina van je website die naar een andere pagina of website gaat, eventueel in een nieuw venster, en vervang er zo nodig een formulier…
+- [Een nieuwe pagina maken met een pagina uit je websitetemplate](https://mijn.autorespond.nl/docs/een-nieuwe-pagina-maken-met-een-pagina-uit-je-websitetemplate/) — Gebruik een pagina uit je websitetemplate als basis voor een nieuwe pagina: door een bestaande pagina te dupliceren of door een opgeslagen pagina uit de bibliotheek in…
 - [Eigen privacyverklaring en algemene voorwaarden gebruiken (externe URL of PDF)](https://mijn.autorespond.nl/docs/eigen-privacyverklaring-en-algemene-voorwaarden-gebruiken-externe-url-of-pdf/) — Heb je je privacyverklaring en algemene voorwaarden al op je eigen website staan, of alleen als PDF-bestand? Dan hoef je [ ]
 - [Je website bouwen en aanpassen met je AI-assistent (Elementor MCP)](https://mijn.autorespond.nl/docs/je-website-bouwen-met-je-ai-assistent-elementor-mcp/) — Laat je AI-assistent pagina's bouwen en aanpassen in je huisstijl, met een voorbeeldlink voordat er iets online gaat. Zo zet je de Elementor MCP-koppeling en de…
 - [Logo aanpassen in de website header](https://mijn.autorespond.nl/docs/logo-aanpassen-in-de-website-header/) — Logo aanpassen in de website header Je kunt het logo in de header van je Autorespond website eenvoudig aanpassen via [ ]
